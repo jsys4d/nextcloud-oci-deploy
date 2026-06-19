@@ -1,0 +1,14 @@
+# NUNCA subir credenciales
+.env
+*.key
+*.pem
+*credentials*
+*password*
+*secret*
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
